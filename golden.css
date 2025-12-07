@@ -1,0 +1,114 @@
+.content-last{
+  margin: 0; 
+  padding: 20px; 
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+  height: max-content; 
+  background: #ffffff; 
+} 
+
+.slider { 
+  padding: 20px;
+  width: 100%; 
+  overflow: hidden; 
+  position: relative; 
+} 
+
+.card-container { 
+  display: flex; 
+  gap: 1rem; 
+  transition: transform 0.5s ease-in-out; 
+} 
+
+.card { 
+  flex: 0 0 300px; 
+  background: #fff; 
+  border-radius: 8px; 
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+  padding: 1rem; 
+  transition: transform 0.3s ease; 
+  cursor: pointer; 
+} 
+
+.card:hover { 
+  transform: scale(1.1); 
+} 
+
+.card img { 
+  width: 100%; 
+  border-radius: 8px; 
+} 
+
+.card h3 { 
+  margin: 1rem 0 0.5rem; 
+  font-size: 1.25rem; 
+} 
+
+.card p { 
+  font-size: 0.9rem; 
+  color: #555; 
+} 
+
+/* Navigation Buttons */ 
+.slider-button { 
+  position: absolute; 
+  top: 50%; 
+  transform: translateY(-50%); 
+  background: rgba(0, 0, 0, 0.5); 
+  color: #fff; 
+  border: none; 
+  padding: 0.5rem 1rem; 
+  cursor: pointer; 
+  border-radius: 4px; 
+  z-index: 10; 
+} 
+
+.slider-button.prev { 
+  left: 10px; 
+} 
+
+.slider-button.next { 
+  right: 10px; 
+} 
+
+.slider-button:hover { 
+  background: rgba(0, 0, 0, 0.8); 
+} 
+
+/* Pagination Dots */ 
+.pagination { 
+  position: absolute; 
+  bottom: 10px; 
+  left: 50%; 
+  transform: translateX(-50%); 
+  display: flex; 
+  gap: 0.5rem; 
+} 
+
+.dot { 
+  width: 10px; 
+  height: 10px; 
+  border-radius: 50%; 
+  background: #ccc; 
+  cursor: pointer; 
+  transition: background 0.3s; 
+} 
+
+.dot.active { 
+  background: #333; 
+} 
+
+@media (max-width: 768px) { 
+  .card { 
+    flex: 0 0 250px; 
+  } 
+
+  .card h3 { 
+    font-size: 1rem; 
+  } 
+
+  .card p { 
+    font-size: 0.8rem; 
+  } 
+} 

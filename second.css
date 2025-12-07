@@ -1,0 +1,113 @@
+.header-adds-holder{
+  width: 100%;
+  height: 60dvh;
+  background-image: url(vehicle/Screenshot\ 2024-05-29\ 173055.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.add-container-inner{
+  background-color: rgba(12, 16, 18, 0.806);
+  height: 100%;
+  width: 100%;
+}
+.collect-section-add{
+  background-color: white;
+  border-radius: 6px;
+  box-shadow: 0px 2px 3px rgb(255, 240, 240);
+}
+.collect-section-add{
+  max-width: 600px;
+  padding: 20px;
+}
+.add-container-inner{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+.big-button{
+  margin-top: 30px;
+  background:linear-gradient(to left,orangered,rgb(13, 90, 152));
+}
+.ast-adds{
+  margin-top: 20px;
+}
+.high-investment-products{
+  margin-top: 30px;
+}
+
+.left-job-full-container{
+  overflow-y: scroll;
+  max-height: 500px;
+  padding: 30px;
+}
+.container-combined-fast{
+  margin-top: 50px;
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit,minmax(min(15em,100%),1fr));
+}
+.right-container-worker{
+  height: max-content;
+  padding: 5px;
+  border-radius: 10px;
+  animation: 1s spin linear infinite;
+  background-image: conic-gradient(from var(--angle),red,blue,red);
+}
+@property --angle{
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+@keyframes spin{
+  from{
+    --angle:0deg;
+  }
+  to{
+    --angle:360deg; 
+  }
+}
+.white-container{
+  border-radius: inherit;
+  padding: 20px;
+  background-color: white;
+}
+.grown-button{
+  margin-top: 30px;
+}
+.sectition-div-developer-job{
+  background-color: white;
+  border-radius: 6px;
+  padding: 4px;
+  box-shadow: 0px 2px 3px black;
+  margin-top: 30px;
+}
+.upper-container-holder-vagat-imge{
+  min-height: 20em;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.inner-selfier{
+  padding: 6px;
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fit,minmax(min(9em,100%),1fr));
+}
+.slifer-01{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.content-image-holder{
+  max-width: 600px;
+}
+.high-investment-products{
+  padding-top: 20px;
+  background-color: rgb(228, 227, 227);
+}
+.sign-up-cord{
+  margin-top: 20px;
+}

@@ -1,0 +1,36 @@
+
+.content{
+  height: max-content;
+  background-color: white;
+  border-radius: 6px;
+  padding: 10px;
+}
+.container{
+  padding: 10px;
+  gap: .5rem;
+}
+.good-work{
+  margin-top: 20px;
+}
+
+.content{
+  margin-top: 1rem;
+}
+@media screen and (min-width:768px) {
+  .container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+  }
+  .four{
+
+    grid-column-start: 2;
+    grid-column-end: 4;
+  }
+  .five{
+   
+    grid-column-start:4;
+    grid-row-end: 4;
+    grid-row-start: 1;
+  }
+  
+}

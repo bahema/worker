@@ -1,0 +1,92 @@
+.inner-first-container-forex{
+ max-width: 800px;
+ display: grid;
+ gap: 20px;
+ grid-template-columns: repeat(auto-fit,minmax(min(9em,100%),1fr));
+}
+
+.conainer-gainer-for{
+  background-color: rgba(198, 198, 198, 0.715);
+  height: max-content;
+  padding: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container-add-image{
+  border-radius: 10px;
+}
+.needed-img{
+  margin-bottom: 1em;
+  border-radius: 10px;
+  transition: all 300ms ease-in-out;
+}
+.needed-img:hover{
+border: 3px solid rgb(255, 213, 105);
+transform: scale(1.005);
+}
+.pinterest-like-image{
+  width: min(1000px,100%);
+  margin: 0 auto;
+  columns:3 300px ;
+  padding: 20px;
+}
+.pintrest-likelinked-image{
+  margin-top: 40px;
+}
+.four-divs-container{
+  display: grid;
+  gap: 20px;
+  padding: 14px;
+  grid-template-columns: repeat(auto-fit,minmax(min(14em,100%),1fr));
+}
+.-useful-limker{
+  padding: 10px;
+  background-color: white;
+  border-radius: 6px;
+  box-shadow: 0px 3px 10px rgb(51, 177, 255);
+}
+.links{
+  border-radius: inherit;
+}
+.content-forex-trader{
+  padding: 5px;
+}
+.upper-container-for-ctpt{
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.content-formemo{
+  padding: 30px;
+  max-width: 600px;
+  background-color: white;
+}
+.four-divs-container{
+  background:linear-gradient(blue,orangered);
+}
+.last-info-header{
+  max-width: calc(80%);
+  padding: 2em;
+}
+@media (max-width: 768px){
+ .last-info-header{
+  width: 100%;
+ } 
+}
+.conainer-gainer-holder{
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(min(20em,100%),1fr));
+  gap: 20px;
+}
+.container-left-div-infos{
+  padding: 20px;
+  background-color: rgba(22, 22, 22, 0.692);
+  border-radius: 10px;
+  color: white;
+}
+.betting{
+  border-radius: 10px;
+  box-shadow: 0px 3px 10px rgb(79, 80, 80);
+}
